@@ -1,0 +1,30 @@
+{
+  "name": "template-projeto-integrador",
+  "version": "1.0.0",
+  "description": "Um projeto completo de JS realizado para o curso de Programador Web",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhDSouza/template-projeto-integrador.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/dhDSouza/template-projeto-integrador/issues"
+  },
+  "homepage": "https://github.com/dhDSouza/template-projeto-integrador#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.17.1",
+    "nodemon": "^3.1.14"
+  }
+}
